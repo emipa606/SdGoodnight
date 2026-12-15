@@ -1,9 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <sd_goodnight_research_medieval_beds.label>mittelalterliche Betten</sd_goodnight_research_medieval_beds.label>
-  <sd_goodnight_research_medieval_beds.description>Nicht wie ein König leben, aber wie einer schlafen.</sd_goodnight_research_medieval_beds.description>
-  <sd_goodnight_research_industrial_beds.label>industrielle Betten</sd_goodnight_research_industrial_beds.label>
-  <sd_goodnight_research_industrial_beds.description>Neue Schlafmöglichkeiten und mehr Zeit für deine Kolonisten aktiv zu sein.</sd_goodnight_research_industrial_beds.description>
-  <sd_goodnight_research_spacer_beds.label>futuristische Betten</sd_goodnight_research_spacer_beds.label>
-  <sd_goodnight_research_spacer_beds.description>Unter der offiziellen Bezeichnung "zukunkftsorientierte Bettenforschung" entdecken deine Forscher was Schlaf wirklich bedeutet.</sd_goodnight_research_spacer_beds.description>
 </LanguageData>

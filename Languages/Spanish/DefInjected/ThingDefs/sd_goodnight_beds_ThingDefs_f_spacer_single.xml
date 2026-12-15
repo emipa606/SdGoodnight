@@ -1,7 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <sd_space_single_bed.label>cama espacial</sd_space_single_bed.label>
-  <sd_space_single_bed.description>Una simple y cómoda cama de diseño espacial. En la tarea de "ir al espacio", esta cama se desarrolló literalmente como una pequeña nave espacial; después de este error fatal, se agregó la posibilidad de dormir dentro y un poco más cómodo.</sd_space_single_bed.description>
-  <sd_cryo_single_bed.label>cama de criptosueño</sd_cryo_single_bed.label>
-  <sd_cryo_single_bed.description>Una simple y cómoda cama de criptosueño. Durante la investigación del criptosueño, surgió la posibilidad de un ciclo corto basado en esta tecnología. Sin embargo, la mayoría de las personas todavía se niegan a usarlas por temor a no despertarse nunca o perder varios años de su vida por accidente.</sd_cryo_single_bed.description>
 </LanguageData>
